@@ -1,0 +1,8 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource prefix="/">
+    <file alias="js/markdown-it.min.js">resources/js/markdown-it.min.js</file>
+    <file alias="js/highlight.min.js">resources/js/highlight.min.js</file>
+    <file alias="css/atom-one-dark.min.css">resources/css/atom-one-dark.min.css</file>
+    <file alias="HELP.md">HELP.md</file>
+</qresource>
+</RCC>
